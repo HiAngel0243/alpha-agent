@@ -1,0 +1,95 @@
+{
+  "明": {
+    "name": "明",
+    "attributes": {
+      "structure": [
+        "日",
+        "月"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "休": {
+    "name": "休",
+    "attributes": {
+      "structure": [
+        "亻",
+        "木"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "林": {
+    "name": "林",
+    "attributes": {
+      "structure": [
+        "木",
+        "木"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "日": {
+    "name": "日",
+    "attributes": {
+      "structure": [
+        "日"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "月": {
+    "name": "月",
+    "attributes": {
+      "structure": [
+        "月"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "木": {
+    "name": "木",
+    "attributes": {
+      "structure": [
+        "木"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "天": {
+    "name": "天",
+    "attributes": {
+      "structure": [
+        "天"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "亮": {
+    "name": "亮",
+    "attributes": {
+      "structure": [
+        "亮"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  },
+  "水": {
+    "name": "水",
+    "attributes": {
+      "structure": [
+        "水"
+      ]
+    },
+    "category": "未知",
+    "is_normal_state": true
+  }
+}
